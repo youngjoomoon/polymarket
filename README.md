@@ -108,5 +108,5 @@ polymarket/
 ## 관련
 
 동일 철학의 자매 프로젝트:
-- [investment](https://github.com/wkaxnd1119/investment) — 주식/ETF 6인 애널리스트 토론 + 백테스트
-- [moneystream](https://github.com/wkaxnd1119/moneystream) — Legend Council 뉴스레터 발행 멀티에이전트
+- [investment](https://github.com/youngjoomoon/investment) — 주식/ETF 6인 애널리스트 토론 + 백테스트
+- [moneystream](https://github.com/youngjoomoon/moneystream) — Legend Council 뉴스레터 발행 멀티에이전트
