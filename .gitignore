@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.pytest_cache/
+
+# 시크릿 / API 키
+.env
+.env.local
+*.key
+*.pem
+
+# 페이퍼 트레이딩 개인 내역 (공개 금지)
+paper/book.json
+paper/logs/
+paper/*.json
+
+# 실행 로그 / 리포트 (개인 트레이딩 추적, 공개 금지)
+logs/
+*.log
+reports/*.json
+stats/
+
+# OS / 에디터
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
